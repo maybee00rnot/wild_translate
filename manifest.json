@@ -6,7 +6,7 @@
     "js": "index.js",
     "css": "style.css",
     "author": "you",
-    "version": "1.1.0",
-    "description": "Detects foreign-language snippets in roleplay messages and replaces them in-place with translations. Supports LLM (with optional dedicated connection profile) and translator APIs (Google / DeepL / Lingva).",
+    "version": "2.0.0",
+    "description": "Detects foreign-language snippets in roleplay messages and replaces them in-place with translations. Paragraph-level LLM mode with batching + fallback; translator API mode (Google / DeepL / Lingva). Detailed debug log with export.",
     "auto_update": false
 }
